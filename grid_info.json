@@ -125822,5 +125822,101 @@
         "link2": "",
         "link3": "",
         "timestamp": 1796721667436
+    },
+    {
+        "gridId": "306482391",
+        "info": "Entity Name: David Page\nYob: 1981",
+        "link1": "https://nebraskapublicmedia.org/en/news/news-articles/lincoln-school-resource-officer-arrested-in-child-sexual-assault-investigation/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306472498",
+        "info": "Name: Sanjay Yadav\nfull name: Sanjay Sarju Yadav\nyob: 1981",
+        "link1": "https://timesofindia.indiatimes.com/city/ranchi/maoist-zonal-commander-sanjay-yadav-sent-to-judicial-custody-in-daltonganj/articleshow/135736001.cms",
+        "link2": "https://www.thehindu.com/news/national/maharashtra/maoist-with-10-lakh-bounty-arrested-in-thane/article71677653.ece",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306480495",
+        "info": "Riskid: R168692945\nEntity Name: Jesus Malave\nAlias: Jay Malave\nYOB: 1969",
+        "link1": "https://www.kadoa.com/companies/people/jesus-malave",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306480267",
+        "info": "Name: José Antonio\nName: José Antonio García Rodríguez",
+        "link1": "https://www.reporteindigo.com/nacional/fgr-juez-vincula-a-proceso-a-el-pagador-de-las-fuerzas-especiales-avendano-de-los-mayos-del-cartel-de-sinaloa-20261205-0022.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306481978",
+        "info": "Entity Name: José Luis García\nName: José Luis García Medina",
+        "link1": "https://www.eluniversal.com.mx/nacion/caen-en-edomex-4-ediles-en-operacion-enjambre/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306430509",
+        "info": "Name: Peter Smith\nName: Peter Luke Smith",
+        "link1": "https://www.belfasttelegraph.co.uk/news/courts/man-accused-of-causing-10k-damage-to-big-fish-sculpture-in-belfast-had-bag-with-hammer-and-hatchet-in-it-court-told/a/161753695.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306479876",
+        "info": "Name: David Herring\nYOB: 1993",
+        "link1": "https://www.cbs17.com/news/local-news/durham-county-news/teen-charged-with-murder-in-deadly-thanksgiving-shooting-in-durham-warrant/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306481092,  306481767",
+        "info": "Name: Sunil Singh\nDOB: Early 20s",
+        "link1": "https://www.hindustantimes.com/cities/chandigarh-news/4-held-with-38-6kg-heroin-in-ferozepur-drone-smuggling-link-probed-101796475137863.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796725657287
+    },
+    {
+        "gridId": "306481341",
+        "info": "Name: Sunil Singh Meena\nDetails: Sunil Meena dropped out of school after the 9th grade in 2014",
+        "link1": "https://timesofindia.indiatimes.com/city/ranchi/jkhand-police-bring-gangster-from-abroad-for-the-first-time-ats-sp/articleshow/123475464.cms",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796736194503
+    },
+    {
+        "gridId": "306482927",
+        "info": "Name: Mohammad Salim Qureshi\nDOB: 1976",
+        "link1": "https://timesofindia.indiatimes.com/city/mumbai/shakeel-brother-in-law-held-for-extortion/articleshow/51229423.cms",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796736194503
+    },
+    {
+        "gridId": "306482745",
+        "info": "Name: Yousuf Ali\nDOB: 1998",
+        "link1": "https://www.thehindu.com/news/national/telangana/three-drug-peddlers-arrested-with-10-grams-of-heroin-in-hyderabad/article71780968.ece",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796736194503
+    },
+    {
+        "gridId": "306433428",
+        "info": "Name: Mohammed Zaman Shalikar\nBirthdate Certainty: Approximated\nMin: 1966-03-21\nMax: 1972-03-20",
+        "link1": "https://spreadingjustice.org/individual-violator/sj96986/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796736194503
     }
 ]
