@@ -124128,6 +124128,14 @@
         "timestamp": 1796363659556
     },
     {
+        "gridId": "306164144",
+        "info": "Name: Michael Murphy\nAlias: Michael P Murphy",
+        "link1": "https://www.bostonglobe.com/2026/12/01/metro/retirement-board-appeals-pension-restoration-police-officer-convicted-fraud/",
+        "link2": "https://window.statereference.com/officers/11906-michael-p-murphy",
+        "link3": "",
+        "timestamp": 1796363659556
+    },
+    {
         "gridId": "306246433",
         "info": "Name: Lü Jianzhong\nDOB: November, 1971",
         "link1": "https://vip.stock.finance.sina.com.cn/corp/view/vCI_CorpManagerInfo.php?stockid=000820&Pcode=30568179&Name=%C2%C0%BD%A8%D6%D0",
@@ -124140,14 +124148,6 @@
         "info": "Entity Name: Julián González\nAlias: Julián Ignacio González",
         "link1": "https://www.infobae.com/sociedad/policiales/2026/11/13/las-nuevas-maniobras-de-narcotrafico-y-lavado-que-realizo-esteban-alvarado-desde-el-penal-de-ezeiza/",
         "link2": "",
-        "link3": "",
-        "timestamp": 1796363659556
-    },
-    {
-        "gridId": "306164144",
-        "info": "Name: Michael Murphy\nAlias: Michael P Murphy",
-        "link1": "https://www.bostonglobe.com/2026/12/01/metro/retirement-board-appeals-pension-restoration-police-officer-convicted-fraud/",
-        "link2": "https://window.statereference.com/officers/11906-michael-p-murphy",
         "link3": "",
         "timestamp": 1796363659556
     },
@@ -124229,7 +124229,7 @@
         "link1": "https://southernmarylandchronicle.com/2026/03/31/federal-indictment-hits-md-gop-treasurer-over-yacht-funds/",
         "link2": "",
         "link3": "",
-        "timestamp": 1796372414567
+        "timestamp": 1796373929367
     },
     {
         "gridId": "306280211",
@@ -124237,7 +124237,7 @@
         "link1": "https://trome.com/actualidad/tren-de-aragua-cabecilla-paso-de-un-departamento-con-vista-al-mar-a-penal-de-challapalca-fue-condenado-a-35-anos-por-explotar-sexualmente-a-337-mujeres-historias-de-policiales-imp-noticia/",
         "link2": "",
         "link3": "",
-        "timestamp": 1796372414567
+        "timestamp": 1796373929367
     },
     {
         "gridId": "306157935",
@@ -124245,7 +124245,15 @@
         "link1": "https://pt.wikipedia.org/wiki/Paulo_Guedes",
         "link2": "",
         "link3": "",
-        "timestamp": 1796372414567
+        "timestamp": 1796373929367
+    },
+    {
+        "gridId": "306172933",
+        "info": "Entity Name: Igor Ferreira da Silva\nYOB: 1967",
+        "link1": "https://www1.folha.uol.com.br/fsp/cotidian/ff27069840.htm",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796373929367
     },
     {
         "gridId": "306247750",
@@ -124253,7 +124261,7 @@
         "link1": "https://www.narayanganjtimes.com/outsite-city/news/38731",
         "link2": "",
         "link3": "",
-        "timestamp": 1796372414567
+        "timestamp": 1796373929367
     },
     {
         "gridId": "306245505",
@@ -124261,7 +124269,7 @@
         "link1": "https://www.timescolonist.com/2026-bc-votes/ex-electoral-area-director-gives-up-sooke-bingo-calling-to-head-to-legislature-12936905",
         "link2": "",
         "link3": "",
-        "timestamp": 1796372414567
+        "timestamp": 1796373929367
     },
     {
         "gridId": "306172007",
@@ -124269,28 +124277,20 @@
         "link1": "https://indiankanoon.org/doc/47460593/",
         "link2": "https://indiankanoon.org/doc/82964535/",
         "link3": "",
-        "timestamp": 1796372414567
+        "timestamp": 1796373929367
     },
     {
         "gridId": "306174672",
         "info": "Name: Javier Martinez Lopez\nDOB: 1978",
-        "link1": "",
+        "link1": "https://patch.com/california/lakeelsinore-wildomar/probationer-denies-dumping-body-outside-corona-church",
         "link2": "",
         "link3": "",
-        "timestamp": 1796372414567
+        "timestamp": 1796373929367
     },
     {
         "gridId": "306175165",
         "info": "Name: Andre Smith\nAlias: Andre T Smith\nDOB: 12-18-1982",
         "link1": "https://foxbaltimore.com/news/local/gallery/surveillance-video-from-tin-can-helped-baltimore-detectives-find-murder-suspect?photo=2",
-        "link2": "",
-        "link3": "",
-        "timestamp": 1796372414567
-    },
-    {
-        "gridId": "306172933",
-        "info": "Entity Name: Igor Ferreira da Silva\nYOB: 1967",
-        "link1": "https://www1.folha.uol.com.br/fsp/cotidian/ff27069840.htm",
         "link2": "",
         "link3": "",
         "timestamp": 1796373929367
@@ -127150,5 +127150,221 @@
         "link2": "",
         "link3": "",
         "timestamp": 1796919769191
+    },
+    {
+        "gridId": "306677762",
+        "info": "Muhammad Saiful Islam\nDOB: 20 December 1970",
+        "link1": "http://en.wikipedia.org/wiki/Mohammad_Saiful_Islam",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306686249",
+        "info": "Paulo Silva\nAKA: Paulo Jorge Silva",
+        "link1": "https://www.dhs.gov/news/2026/10/13/hsi-arrests-alien-charged-illegally-voting-pennsylvania",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306667252",
+        "info": "Seyyed Abbas HOSSEINI\nDOB: 1980",
+        "link1": "https://facesofcrime.org/profile/568/seyyed-abbas-hosseini/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306696021",
+        "info": "Xie Kun\nDOB: 1973",
+        "link1": "https://baike.baidu.com/item/%E8%B0%A2%E5%A0%83/22101141?bst=1796928828.09ae2be54f04488a",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306669474",
+        "info": "Zhang Yuxuan\nYOB: 2006",
+        "link1": "https://japan-forward.com/tokyo-fatal-platform-push-highlights-need-for-safety-doors/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306704237",
+        "info": "Aaron II Ford\nDOB: 2001",
+        "link1": "https://lasvegassun.com/news/2009/jan/20/vegas-family-trip-dc-lesson-kids-their-potential/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306669058",
+        "info": "Choi Yoon\nDOB: 09/06/1963",
+        "link1": "https://en.namu.wiki/w/%EC%B5%9C%EC%9C%A4(%EA%B8%B0%EC%97%85%EC%9D%B8)",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306669280",
+        "info": "Hüseyin Keskin\nYOB: 1968",
+        "link1": "https://yerel-haberler.haberturk.com/aydin-haberleri/aydinda-2-bebegini-oldurdugu-iddiasiyla-yeniden-yargilanan-babaya-agirlastirilmis-muebbet-119533852",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306668816",
+        "info": "Zhang Hua\nDOB: 04/-/1968",
+        "link1": "https://vip.stock.finance.sina.com.cn/corp/view/vCI_CorpManagerInfo.php?stockid=600476&Pcode=30398249&Name=%D5%C5%BB%AA",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306614909",
+        "info": "Entity Name:\nAmit Kumar Sharma\nYOB : 1990",
+        "link1": "https://www.hindustantimes.com/cities/delhi-news/4-arrested-for-cheating-delhi-man-of-rs-2-76l-by-promising-loan-on-insurance-policy-101794996732224.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306688117",
+        "info": "Entity Name:\nJosé Rodríguez Ochoa\nFull Name : José Isaac Rodríguez Ochoa",
+        "link1": "https://www.parabolica.mx/2026/estatal/item/15145-suman-nueve-alcaldes-detenidos-desde-2025",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306689536",
+        "info": "Juan Aguilar Naranjo\nimage: https://www.dhs.gov/wow",
+        "link1": "",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306688542",
+        "info": "John Tommy Allen Jr.\nJohn Thomas Edward Allen Jr\nYOB : 1993",
+        "link1": "https://www.the-sun.com/news/17403881/john-thomas-edward-allen-murdered-family-gofundme/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306686901",
+        "info": "Juan Guerrero Hernandez\nJuan A. Guerrero Hernandez\ndob  - 2006",
+        "link1": "https://www.jsonline.com/story/news/crime/2026/12/07/milwaukee-bank-victim-in-a-nearly-100000-money-laundering-scheme/93136143007/",
+        "link2": "https://www.jsonline.com/story/news/crime/2026/12/07/milwaukee-bank-victim-in-a-nearly-100000-money-laundering-scheme/93136143007/",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306685360",
+        "info": "Stewart Lee Simon, DOB: 1999",
+        "link1": "https://www.mlive.com/news/muskegon/2026/12/man-facing-terrorism-charges-now-accused-of-plotting-parents-murders-from-jail.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306685526",
+        "info": "Luis Enrique García Amador\nYOB: 1999",
+        "link1": "https://heraldonet.com/2026/11/26/detienen-en-nigeria-a-cinco-mexicanos-tras-el-desmantelamiento-de-un-laboratorio-industrial-de-metanfetaminas/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306686074",
+        "info": "Héctor Beltrán Leyva\nHéctor Manuel Beltrán Leyva\nBorn: 15 February 1962\nDied: 18 November 2018\nwiki: https://en.wikipedia.org/wiki/H%C3%A9ctor_Beltr%C3%A1n_Leyva",
+        "link1": "https://en.wikipedia.org/wiki/H%C3%A9ctor_Beltr%C3%A1n_Leyva",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306784676",
+        "info": "John Charles Wilson II\nRock Hill, SC",
+        "link1": "https://mybadbroker.com/brokers/john-charles-wilson-ii-barred-failure-to-provide-information-2026-09",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306686464",
+        "info": "Jose Hernandez\nJose Angel Aranguren Hernandez\nDOB: 08/18/1999",
+        "link1": "https://www.kcur.org/news/2026-12-10/missouri-insurance-fraud-broker-licence-indictmenthttps://www.justice.gov/sites/default/files/2026-12/Indictment%20-%20United%20States%20v.%20Clemente%20Jose%20Romero%20Bravo%2C%20et.%20al.pdf",
+        "link2": "https://www.newsweek.com/migrants-accused-of-dressing-as-women-in-extraordinary-730m-health-scam-12803197",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306686326",
+        "info": "Shahid Khan , DOB: 1980",
+        "link1": "https://www.newindianexpress.com/states/madhya-pradesh/2026/Dec/07/gym-trainer-middlemen-at-centre-of-illegal-ammunition-network-six-arrested-in-bhopal",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306736177",
+        "info": "Mohammad Jahangir Alam\nAge logic: 28th Civil Service Examination on 1st December 2010 +- 1/2 years for processing",
+        "link1": "https://www.linkedin.com/in/md-jahangir-alam-491a6aa3/",
+        "link2": "https://www.dhakatribune.com/bangladesh/367871/gazette-published-increasing-the-maximum-age-for",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306736181",
+        "info": "Md Masudur Rahman Shipon\nDob- 1976\n৫০ বছর মো. মাসুদুর রহমান শিপন",
+        "link1": "https://newsdesk.bd/news/shah-hasinas-aides-grandson-shipon-arrested-in-turag",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306786756",
+        "info": "Hector Lopez-Agudelo\nHector Ignacio Lopez-Agudelo",
+        "link1": "https://www.sec.gov/files/litigation/complaints/2026/complaint26713.pdf",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306687858",
+        "info": "Entity ID:  306687858\nEntity Name:  Sidney Davis\nFull name :  Sidney Emmanuel Davis Jr.",
+        "link1": "https://www.macombgov.org/node/55/news/estranged-husband-arraigned-charge-first-degree-murder",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306688213",
+        "info": "Jose G. Rojas-Martinez\nimage- https://cwbchicago.com/2026/12/chicago-family-held-hostage-beaten-in-home-invasion-organized-by-venezuelan-street-gang-atf.html",
+        "link1": "",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306689280",
+        "info": "Jeffrey Lee\nDOB : December 1995",
+        "link1": "https://www.fastpeoplesearch.com/jeffrey-lee_id_G-4367718689328787436",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
+    },
+    {
+        "gridId": "306736164",
+        "info": "Entity ID:  306736164\nEntity Name:\nChen Yong\ndob : 1985",
+        "link1": "https://newsable.asianetnews.com/world/bangladesh-chinese-national-allegedly-used-fake-marriage-papers-to-deceive-15-women-articleshow-xu6ecsu",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1796965492513
     }
 ]
