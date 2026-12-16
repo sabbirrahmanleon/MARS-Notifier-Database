@@ -129672,14 +129672,6 @@
         "timestamp": 1797394527549
     },
     {
-        "gridId": "306949271",
-        "info": "Name: Siemens\nStatus: Backdated",
-        "link1": "",
-        "link2": "",
-        "link3": "",
-        "timestamp": 1797394527549
-    },
-    {
         "gridId": "306945488",
         "info": "Name: Thomas Smith\nYOB: 1993",
         "link1": "https://www.bbc.com/news/articles/c2d2l470xr5o",
@@ -129841,9 +129833,9 @@
     },
     {
         "gridId": "306947818",
-        "info": "Name: John Carrington\nDOB: 1966",
+        "info": "Name: John Carrington\nFull Name: John Eugene Carrington\nDOB: 1966",
         "link1": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
-        "link2": "",
+        "link2": "https://www.quiverquant.com/insiders/1434884/Carrington-John-Eugene",
         "link3": "",
         "timestamp": 1797396756142
     },
@@ -129865,7 +129857,7 @@
     },
     {
         "gridId": "306944702",
-        "info": "Name: Dewayne Smith\nAlias: Dewayne L. Smith",
+        "info": "Name: Dewayne Smith\nAlias: Dewayne L. Smith\nJuly 1965",
         "link1": "https://www.medscape.com/viewarticle/promise-and-perils-alternative-cancer-clinics-2026a1000qp7?form=fpf",
         "link2": "https://storage.courtlistener.com/recap/gov.uscourts.utd.135506/gov.uscourts.utd.135506.9.0.pdf",
         "link3": "",
