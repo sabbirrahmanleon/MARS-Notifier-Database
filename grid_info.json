@@ -129928,7 +129928,7 @@
         "timestamp": 1797398739190
     },
     {
-        "gridId": "306945820",
+        "gridId": "306945820, 306945393",
         "info": "Name: Daniel de Castro\nDaniel de Castro Sousa\ndob: October 23 , 1967",
         "link1": "https://pt.wikipedia.org/wiki/Daniel_de_Castro",
         "link2": "",
@@ -129995,14 +129995,6 @@
         "gridId": "307000834",
         "info": "Entity Name: Jason White\nYOB: 1998",
         "link1": "https://www.knysnaplettherald.com/News/Article/Local-News/jason-white-takes-the-speaker-s-chair-202612030655",
-        "link2": "",
-        "link3": "",
-        "timestamp": 1797401147961
-    },
-    {
-        "gridId": "307001424",
-        "info": "Name: John Davies\nDeceased dates: 25 April 1938 – 16 February 2015",
-        "link1": "https://en.wikipedia.org/wiki/John_Davies_(historian)",
         "link2": "",
         "link3": "",
         "timestamp": 1797401147961
@@ -130182,5 +130174,101 @@
         "link2": "",
         "link3": "",
         "timestamp": 1797413742948
+    },
+    {
+        "gridId": "307001342",
+        "info": "Name: Derek Smith\nFull name: Derek J Smith",
+        "link1": "https://www.pathogenevolution.zoo.cam.ac.uk/directory/dereksmith",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797421405907
+    },
+    {
+        "gridId": "307040615",
+        "info": "Name: Mohammad Ali Hossain\nDOB: 1961",
+        "link1": "https://www.bssnews.net/law-and-court/456760",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797421405907
+    },
+    {
+        "gridId": "307079572",
+        "info": "Name: Alejandro Anguiano\nMaximum DOB: 1988\nMother's DOB: 1973",
+        "link1": "https://www.justice.gov/usao-sdca/pr/conspirator-involved-alien-smuggling-organization-extradited-united-states",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797421405907
+    },
+    {
+        "gridId": "307083123",
+        "info": "Name: Mohamed Ahmed Mahmoud SHOUKRI",
+        "link1": "https://www.gmc-uk.org/registrants/7498095",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797421405907
+    },
+    {
+        "gridId": "306947800",
+        "info": "Name: Michael C. Morgan\nAlias: Michael Creighton Morgan, Michael D Morgan, Michael L Morgan\nDOB: August 1968, 1969\nGEO: NM",
+        "link1": "https://www.nndb.com/people/258/000171742/",
+        "link2": "https://www.crunchbase.com/person/michael-c-morgan",
+        "link3": "https://in.marketscreener.com/insider/MICHAEL-MORGAN-A02MUR/",
+        "timestamp": 1797421405907
+    },
+    {
+        "gridId": "307036987",
+        "info": "Name: Cole Muir\nYOB: 1998",
+        "link1": "https://news.lancashire.police.uk/news/2026/november/blackpool-cocaine-gang-given-prison-sentences-totalling-more-than-80-years/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797421405907
+    },
+    {
+        "gridId": "307038901",
+        "info": "Name: Carlos López\nAlias: CARLOS AUGUSTO LOPEZ",
+        "link1": "https://rmicourts.org/wp-content/uploads/250311-Ord-Grntg-MTD-NAVIOS-v-Lopez-24-1839.pdf",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797421405907
+    },
+    {
+        "gridId": "307039742",
+        "info": "Name: Mohammad Ali\nDOB: 1993",
+        "link1": "https://www.sentinelassam.com/cities/guwahati-city/city-police-arrest-5-drug-peddlers-in-separate-raids-in-guwahati#goog_fullscreen_ad",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797422029609
+    },
+    {
+        "gridId": "307012642",
+        "info": "Name: Kim Byung-kee\nDOB: 10 July 1961",
+        "link1": "https://en.wikipedia.org/wiki/Kim_Byung-kee",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797422029609
+    },
+    {
+        "gridId": "307001424",
+        "info": "Name: John Davies\nDOB: 04/25/1938\nDeceased: 02/16/2015",
+        "link1": "https://en.wikipedia.org/wiki/John_Davies_(historian)",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797422029609
+    },
+    {
+        "gridId": "307013685",
+        "info": "Name: Md. Miraj Hossain\nDOB: 2006",
+        "link1": "https://www.jugantor.com/capital/1198962",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797422029609
+    },
+    {
+        "gridId": "307013686",
+        "info": "Name: Md. Sabbir Hossain\nDOB: 2004",
+        "link1": "https://www.jugantor.com/capital/1198962",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797422029609
     }
 ]
