@@ -754,5 +754,14 @@
         "keyword": "IMO number, #Vessel",
         "message": "Grid is Likely a Vessel",
         "position": "bottom-center"
+    },
+    {
+        "active": true,
+        "color": "#b71c1c",
+        "exception": "",
+        "fontSize": "22px",
+        "keyword": "Firm Number: BV02007V",
+        "message": "Haat Lagao!!!!!",
+        "position": "bottom-center"
     }
 ]
