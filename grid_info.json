@@ -129752,8 +129752,8 @@
         "timestamp": 1797394527549
     },
     {
-        "gridId": "306998680",
-        "info": "Name: Elizabeth Rosario",
+        "gridId": "306998680, 306998641",
+        "info": "Name: Elizabeth Rosario\nImage",
         "link1": "https://www.newsday.com/real-estate/east-coast-buds-west-babylon-be10xtbi",
         "link2": "",
         "link3": "",
@@ -130225,9 +130225,9 @@
     },
     {
         "gridId": "307038901",
-        "info": "Name: Carlos López\nAlias: CARLOS AUGUSTO LOPEZ",
+        "info": "Name: Carlos López\nAlias: CARLOS AUGUSTO LOPEZ\nYoB: 1961",
         "link1": "https://rmicourts.org/wp-content/uploads/250311-Ord-Grntg-MTD-NAVIOS-v-Lopez-24-1839.pdf",
-        "link2": "",
+        "link2": "https://www.marketscreener.com/insider/CARLOS-AUGUSTO-LOPEZ-A0KOY6/",
         "link3": "",
         "timestamp": 1797421405907
     },
@@ -130606,5 +130606,29 @@
         "link2": "",
         "link3": "",
         "timestamp": 1797489268837
+    },
+    {
+        "gridId": "307039671",
+        "info": "Name: Cristina Gutierrez\nDOB: 1973",
+        "link1": "https://www.justice.gov/usao-sdca/pr/conspirator-involved-alien-smuggling-organization-extradited-united-states",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797491047262
+    },
+    {
+        "gridId": "307037982",
+        "info": "Name: Garath Jones\nyob- 1986",
+        "link1": "https://uk.news.yahoo.com/unsuspecting-woman-had-no-idea-131958809.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797491047262
+    },
+    {
+        "gridId": "307039668",
+        "info": "Name: Maria Coleman Carver\nyob 1985",
+        "link1": "https://www.yanceycountysheriff.org/recentArrests",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797491047262
     }
 ]
