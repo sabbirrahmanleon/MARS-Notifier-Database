@@ -41,7 +41,7 @@
         "exception": "",
         "fontSize": "18px",
         "keyword": "Firm Number: ZO01000P + \"PEP\"",
-        "message": "Alert <b>L1</b> & Rated US PEPs<br>\nCheck for Fortune Rule",
+        "message": "Alert <b>L1</b> & Rated US PEPs<br>",
         "position": "middle-left"
     },
     {
