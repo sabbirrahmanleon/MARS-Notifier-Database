@@ -40,8 +40,8 @@
         "color": "#1565c0",
         "exception": "",
         "fontSize": "18px",
-        "keyword": "Firm Number: ZO01000P",
-        "message": "No NRSK<br>\nAlert <b>L1</b> & Rated US PEPs<br>\nCheck for Fortune Rule",
+        "keyword": "Firm Number: ZO01000P + \"PEP\"",
+        "message": "Alert <b>L1</b> & Rated US PEPs<br>\nCheck for Fortune Rule",
         "position": "middle-left"
     },
     {
