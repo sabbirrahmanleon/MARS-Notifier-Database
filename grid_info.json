@@ -130912,14 +130912,6 @@
         "timestamp": 1797571322471
     },
     {
-        "gridId": "307165088",
-        "info": "Name: Rashid Khan\nYoB: 2004",
-        "link1": "https://mapmytimes.com/articles/jabalpur-police-bust-mobile-theft-racket-five-arrested-104-phones-2026",
-        "link2": "",
-        "link3": "",
-        "timestamp": 1797571322471
-    },
-    {
         "gridId": "307285023",
         "info": "Name: Clifford Brown\nyob: 1974",
         "link1": "https://www.justice.gov/usao-nj/pr/five-members-new-jersey-and-philadelphia-drug-trafficking-organization-including-two",
@@ -131321,9 +131313,9 @@
     },
     {
         "gridId": "307167179",
-        "info": "Name: James Christopher\nAlias: James Christopher Lim Napoles",
+        "info": "Name: James Christopher\nAlias: James Christopher Lim Napoles\nDOB - 1993",
         "link1": "https://bworldonline.com/the-nation/2026/12/15/801398/napoles-8-others-convicted-for-p900-m-malampaya-fund-misuse/",
-        "link2": "",
+        "link2": "https://www.justice.gov/usao-cdca/pr/six-filipinos-indicted-domestic-and-international-money-laundering-and-conspiracy-multi",
         "link3": "",
         "timestamp": 1797594325617
     },
@@ -131478,5 +131470,93 @@
         "link2": "",
         "link3": "",
         "timestamp": 1797599466680
+    },
+    {
+        "gridId": "307326037",
+        "info": "Name: Tim Denis\nAlias: Timothy Joseph Denis",
+        "link1": "https://brokercheck.finra.org/individual/summary/2582129",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307165187",
+        "info": "Name: Jorge Fernández Díaz\nDOB: 6 April 1950",
+        "link1": "https://en.wikipedia.org/wiki/Jorge_Fern%C3%A1ndez_D%C3%ADaz",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307165259",
+        "info": "Name: Claudio López\nAlias: Claudio Pablo López",
+        "link1": "https://www.navioslogistics.com/news/navios-south-american-logistics-inc-reports-final-court-ruling-dismissing-forme/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307167131",
+        "info": "Name: Ankush Kumar\nDOB: 2008",
+        "link1": "https://t-en-tz.obnews.co/Flow/News/id/18983284.html?val=369e08f9da44ef5a541f216aca9159f8&channel=tr&ch=transsion&g_v=KuWHbAlrskpmiNPQXW_eLA_7xScl2-1Ttgfo9wtngH0qlAW_af9cbuPLHCJMiKUD",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307284953",
+        "info": "Name: Martin Larios Garcia\nDOB: 1974-11-11",
+        "link1": "https://www.opensanctions.org/entities/ofac-59211/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307284954",
+        "info": "Name: Alberto Caballero Brousset\nDOB: 18 Feb 1962",
+        "link1": "https://ofac.treasury.gov/recent-actions/20261209",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307220169",
+        "info": "Name: Alex Walsh",
+        "link1": "",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307267604",
+        "info": "Name: John Smith IV\nDOB: 2008",
+        "link1": "https://triblive.com/local/valley-news-dispatch/3-charged-in-alleged-arnold-home-burglary/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307165088",
+        "info": "Name: Rashid Khan\nDOB: 2004",
+        "link1": "https://www.thehitavada.com/Encyc/2026/12/16/five-arrested-in-stolen-mobile-phone-trading-racket-104-phones-recovered.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307284998",
+        "info": "Name: Samuel Brooks\nDOB: 1951",
+        "link1": "https://www.justice.gov/usao-ndil/pr/ten-defendants-charged-drug-trafficking-probe-targeting-fentanyl-laced-heroin-sales",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
+    },
+    {
+        "gridId": "307314151",
+        "info": "Name: JOHN PATRICK POST\nDOB: January 1962",
+        "link1": "https://www.truepeoplesearch.com/find/person/pr0r0r692ru989068l06",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797605471648
     }
 ]
