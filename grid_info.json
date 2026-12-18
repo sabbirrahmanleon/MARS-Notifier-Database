@@ -131073,9 +131073,9 @@
     },
     {
         "gridId": "307240600",
-        "info": "Name: Dave Wilson\nDOB: 1955",
+        "info": "Name: Dave Wilson\nDave L Wilson    \nDOB: 1955",
         "link1": "https://www.daily-jeff.com/story/news/local/2026/11/03/guernsey-county-commissioner-seat-claimed-by-dave-wilson/92335292007/",
-        "link2": "",
+        "link2": "https://guernseycounty.gov/wp-content/uploads/20https://guernseycounty.gov/wp-content/uploads/2026/02/11.25.25.invitation.to_.bid_.countyhomefarm.pdf26/02/11.25.25.invitation.to_.bid_.countyhomefarm.pdf",
         "link3": "",
         "timestamp": 1797575102072
     },
@@ -131190,5 +131190,61 @@
         "link2": "",
         "link3": "",
         "timestamp": 1797578171503
+    },
+    {
+        "gridId": "307240066",
+        "info": "Name: Jorge Martínez\nAlias: Jorge Daniel Martínez",
+        "link1": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/11890458/boca-femenino-jefa-de-prensa-denuncia-entrenador-por-acoso",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797583335813
+    },
+    {
+        "gridId": "307285003",
+        "info": "Name: David Lamb\nDOB: 1966",
+        "link1": "https://www.justice.gov/usao-ndil/pr/ten-defendants-charged-drug-trafficking-probe-targeting-fentanyl-laced-heroin-sales",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797583335813
+    },
+    {
+        "gridId": "307147744",
+        "info": "Name: James Krause\nAlias: James Leo Krause\nDOB: June 4, 1986",
+        "link1": "https://en.wikipedia.org/wiki/James_Krause_(fighter)",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797583335813
+    },
+    {
+        "gridId": "307219327",
+        "info": "Name: Guilherme Antonio\nFathers YOB: 1982",
+        "link1": "https://sapl.portonacional.to.leg.br/parlamentar/20",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797583335813
+    },
+    {
+        "gridId": "307166658",
+        "info": "Name: Robert Welsh\nAlias: Robert D Welsh",
+        "link1": "https://hoodline.com/2026/12/four-texans-among-five-indicted-in-139m-fraud-scheme-tied-to-fake-bond-trading/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797583335813
+    },
+    {
+        "gridId": "307215135",
+        "info": "Name: DAVID BARNETT\nDOB: Mar 1991",
+        "link1": "https://www.familytreenow.com/records/people/address/438-union-ave_west-haven-ct-06516",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797583335813
+    },
+    {
+        "gridId": "307240766",
+        "info": "Name: Md. Abu Zahir\nDOB: 03/03/1963",
+        "link1": "https://en.wikipedia.org/wiki/Md._Abu_Zahir",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797583335813
     }
 ]
