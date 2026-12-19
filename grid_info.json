@@ -132193,7 +132193,7 @@
     },
     {
         "gridId": "307398535",
-        "info": "Name: Terry Lajace Lee\nGEO: Gainesville, Florida",
+        "info": "Name: Terry Lajace Lee\nGEO: Gainesville, Florida\n1982",
         "link1": "https://www.justice.gov/usao-ndfl/pr/five-gainesville-men-indicted-dog-fighting-offenses",
         "link2": "",
         "link3": "",
@@ -132206,5 +132206,77 @@
         "link2": "",
         "link3": "",
         "timestamp": 1797689804540
+    },
+    {
+        "gridId": "307330810",
+        "info": "Name: Ron Yeffet\nDOB: April 18, 1966",
+        "link1": "https://exit.al/exit-explains/who-is-ron-yeffet-profile-of-a-shady-businessman-that-dominates-al-i48067",
+        "link2": "https://powerexecs.com/profile/ron-yeffet",
+        "link3": "",
+        "timestamp": 1797693469731
+    },
+    {
+        "gridId": "307405000",
+        "info": "Name: Jose Antonio Machuca Bailon\nDOB: 12 Jun 1978",
+        "link1": "https://ofac.treasury.gov/recent-actions/20261209",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797693469731
+    },
+    {
+        "gridId": "307331100",
+        "info": "Name: César Augusto Rodríguez Severino\nYOB: 1971",
+        "link1": "https://www.infobae.com/republica-dominicana/2026/11/30/colombia-entrego-a-republica-dominicana-a-alias-dondy-requerido-por-narcotrafico-y-lavado-de-activos/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797693469731
+    },
+    {
+        "gridId": "307247804",
+        "info": "Name: Ivan Ramirez Quintero\nYOB: 1943",
+        "link1": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Ram%C3%ADrez_Quintero",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797693469731
+    },
+    {
+        "gridId": "307263455",
+        "info": "Name: Dan J. Sullivan\nAlias: Daniel James Sullivan Jr\nDOB: June 1957",
+        "link1": "https://historica.fandom.com/wiki/Dan_J._Sullivan",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797696621245
+    },
+    {
+        "gridId": "307264264",
+        "info": "Name: Robinson Romero Mardones\nDOB: 1972",
+        "link1": "https://www.t13.cl/noticia/nacional/amenazaban-afiliados-para-mantenerse-poder-quien-presidente-del-sindicato-miner-15-12-2026",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797696621245
+    },
+    {
+        "gridId": "307267099",
+        "info": "Name: Joseph F. Kasper\nDOB: 1956",
+        "link1": "https://cjc.azurewebsites.us/Press.Releases/2026.Releases/Kasper.Joseph.F.Release.2026-08-06.pdf",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797696621245
+    },
+    {
+        "gridId": "307267265",
+        "info": "Name: Jose Alfredo Vasquez Garza",
+        "link1": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797696621245
+    },
+    {
+        "gridId": "307266321",
+        "info": "Name: David Dunbar\nAlias: David A Dunbar\nDOB: 1968",
+        "link1": "https://offenderrecords.org/offender-list/D/200300/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797696621245
     }
 ]
