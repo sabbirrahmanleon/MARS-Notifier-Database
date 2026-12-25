@@ -763,5 +763,14 @@
         "keyword": "Firm Number: BV02007V",
         "message": "Haat Lagao!!!!!",
         "position": "bottom-center"
+    },
+    {
+        "active": true,
+        "color": "#b71c1c",
+        "exception": "",
+        "fontSize": "18px",
+        "keyword": "Firm Number: RS03000P + r-icon-org",
+        "message": "For REG, SEC, FRD, BUS events, only alert on fines above $500,000 <br>\nNo Fine, No Match",
+        "position": "middle-left"
     }
 ]
