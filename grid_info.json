@@ -133256,14 +133256,6 @@
         "timestamp": 1797935389282
     },
     {
-        "gridId": "2830",
-        "info": "Name: Robert Gray\nAlias: Robert Gray III",
-        "link1": "https://www.irvingjournal.com/s/2830/Fort-Worth-Man-Fatally-Shot-During-Altercation-in-South-Edgewood-Area-Suspect-Arrested.php",
-        "link2": "",
-        "link3": "",
-        "timestamp": 1797935389282
-    },
-    {
         "gridId": "307506565",
         "info": "Name: Robert Gray\nAlias: Robert Gray III",
         "link1": "https://www.irvingjournal.com/s/2830/Fort-Worth-Man-Fatally-Shot-During-Altercation-in-South-Edgewood-Area-Suspect-Arrested.php",
@@ -133339,6 +133331,14 @@
         "gridId": "307513807",
         "info": "Name: Jose Molina-Ovalle\nDOB: 1999",
         "link1": "https://www.justice.gov/usao-ma/pr/two-men-indicted-drug-conspiracy-and-firearms-charges",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1797935389282
+    },
+    {
+        "gridId": "2830",
+        "info": "Name: Robert Gray\nAlias: Robert Gray III",
+        "link1": "https://www.irvingjournal.com/s/2830/Fort-Worth-Man-Fatally-Shot-During-Altercation-in-South-Edgewood-Area-Suspect-Arrested.php",
         "link2": "",
         "link3": "",
         "timestamp": 1797935389282
@@ -134422,5 +134422,53 @@
         "link2": "",
         "link3": "",
         "timestamp": 1798161645698
+    },
+    {
+        "gridId": "307798929",
+        "info": "Name: Võ Doãn Mỹ Phước\nYOB: 1965",
+        "link1": "https://e.vnexpress.net/news/news/crime/siblings-get-life-decades-in-prison-for-having-8-relatives-declared-dead-to-claim-3m-family-home-5154841.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798171195027
+    },
+    {
+        "gridId": "307827564",
+        "info": "Name: Thomas Walker\nAlias: Thomas William Walker\nDOB: December 24",
+        "link1": "https://kazsource.com/podcast-entrepreneur-perspectives-metta-natural-beverage-co-founder-thomas-walker",
+        "link2": "https://www.linkedin.com/in/twwalks/",
+        "link3": "",
+        "timestamp": 1798171195027
+    },
+    {
+        "gridId": "307827557",
+        "info": "Name: Ryan William Mason",
+        "link1": "https://www.otcmarkets.com/stock/WLDPF/profile",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798171195027
+    },
+    {
+        "gridId": "307827838",
+        "info": "Name: Erin Miller\nYOB: 1980\nFull name: Erinn Colleen Miller",
+        "link1": "https://www.carsonnow.org/12/23/2026/douglas-school-board-trustee-pleads-guilty-to-embezzlement-in-california-case",
+        "link2": "https://www.recordcourier.com/news/2026/oct/26/school-trustee-held-on-1-million-bail-in-embezzlement-charges/",
+        "link3": "",
+        "timestamp": 1798171195027
+    },
+    {
+        "gridId": "307809737",
+        "info": "Entity Name: Mike Lindell\nAlias: My Pillow Guy\nAlias: Mikey\nFull Name: Michael James Lindell\nYOB: June 28, 1961",
+        "link1": "https://simple.wikipedia.org/wiki/Mike_Lindell",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798171195027
+    },
+    {
+        "gridId": "307828719",
+        "info": "Name: Narinder Singh\nYOB: 1972",
+        "link1": "https://www.canada.ca/en/border-services-agency/news/2022/08/cbsa-seizure-of-suspected-cocaine-leads-to-criminal-charges-by-the-rcmp.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798171195027
     }
 ]
