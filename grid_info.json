@@ -136464,7 +136464,7 @@
         "timestamp": 1798601551985
     },
     {
-        "gridId": "308053501",
+        "gridId": "308053501, 308103210, 308102891, 308102424",
         "info": "Mohammad Ali Sharaf\ndob - September 10, 1971\nDied - December 26, 2026",
         "link1": "https://english.almanar.com.lb/article/167977/",
         "link2": "",
@@ -136537,7 +136537,7 @@
     },
     {
         "gridId": "308067528",
-        "info": "Terry Cole\n1991, 190",
+        "info": "Terry Cole\n1991, 1990",
         "link1": "https://vocm.com/2025/08/11/bay-roberts-murder-prelim/",
         "link2": "",
         "link3": "",
@@ -136617,9 +136617,9 @@
     },
     {
         "gridId": "308090684",
-        "info": "Scott Martin\ndob: 1978",
+        "info": "Scott Martin\nDate of birth : May 1978\nFull Name: Scott Andrew MARTIN",
         "link1": "https://www.bbc.com/news/articles/cmn4kezg0jq5o",
-        "link2": "",
+        "link2": "https://find-and-update.company-information.service.gov.uk/officers/BpRNx-IQSEX3wBCMyehwByzwRKI/appointments",
         "link3": "",
         "timestamp": 1798601551985
     },
@@ -136784,7 +136784,7 @@
         "timestamp": 1798607967734
     },
     {
-        "gridId": "308089921",
+        "gridId": "308089921, 308174204",
         "info": "Name: James Krause\nAlias: James Leo Krause\nDOB: June 4, 1986",
         "link1": "https://en.wikipedia.org/wiki/James_Krause_(fighter)",
         "link2": "",
@@ -136809,7 +136809,7 @@
     },
     {
         "gridId": "308164579",
-        "info": "Name: Chris Smith\nDOB: October 1974",
+        "info": "Name: Chris Smith\nChristopher Drake Smith\nChistopher D Smith\nDOB: October 1974",
         "link1": "https://www.fastpeoplesearch.com/christopher-smith_id_G-8717156382608037940",
         "link2": "",
         "link3": "",
@@ -136865,8 +136865,8 @@
     },
     {
         "gridId": "308102620",
-        "info": "Name: Rajesh Modibai Patel\nGEO: NRSK",
-        "link1": "",
+        "info": "Name: Rajesh Modibai Patel\nGEO: NRSK\nDOB : 1955",
+        "link1": "https://www.justice.gov/usao-ndga/pr/atlanta-va-doctor-guilty-sexually-assaulting-female-veteran-patient",
         "link2": "",
         "link3": "",
         "timestamp": 1798607967734
@@ -137384,7 +137384,7 @@
         "timestamp": 1798688850078
     },
     {
-        "gridId": "308195008",
+        "gridId": "308195008, 308191366",
         "info": "Name: Ben Wallace\nAlias: Robert Ben Lobban Wallace\nDob: 15 May 1970",
         "link1": "https://en.wikipedia.org/wiki/Ben_Wallace_(politician)",
         "link2": "",
@@ -137537,7 +137537,7 @@
     },
     {
         "gridId": "308194776",
-        "info": "Name: Gurpreet Singh\nDOB: 1982",
+        "info": "Name: Gurpreet Singh\nDOB: 1982\nGEO: West Chester, Ohio",
         "link1": "https://www.courttv.com/news/man-convicted-of-massacring-4-people-claims-defense-attorneys-were-ineffective/",
         "link2": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-gurpreet-singhs-death-sentence-upheld-by-ohio-supreme-court-convicted-of-killing-wife-3-family-members-in-2019-will-he-face-the-death-penalty-despite-ohios-pause-on-executions-since-2018/articleshow/137017850.cms",
         "link3": "",
@@ -137622,5 +137622,69 @@
         "link2": "",
         "link3": "",
         "timestamp": 1798699575054
+    },
+    {
+        "gridId": "308193917",
+        "info": "DOB: 2003",
+        "link1": "https://dailyvoice.com/article/nypds-md-karibul-hasan-kabbo-arrested-for-rape-in-ny-cops/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
+    },
+    {
+        "gridId": "308193254",
+        "info": "DOB: 2003",
+        "link1": "https://dailyvoice.com/article/nypds-md-karibul-hasan-kabbo-arrested-for-rape-in-ny-cops/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
+    },
+    {
+        "gridId": "308192299",
+        "info": "DOB: 2003",
+        "link1": "https://dailyvoice.com/article/nypds-md-karibul-hasan-kabbo-arrested-for-rape-in-ny-cops/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
+    },
+    {
+        "gridId": "308263148",
+        "info": "Name: Johnny Adams\nFull Name: Johnny Wade Adams\nage: 1967",
+        "link1": "https://www.wafb.com/2026/12/29/husband-baton-rouge-councilwoman-charged-with-public-bribery-money-laundering",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
+    },
+    {
+        "gridId": "308265924",
+        "info": "Name: Mohammad Hasan Kardiya\nAlias: Mohammad Hasan Hanif Kardiya\nDOB: 2006",
+        "link1": "https://indianexpress.com/article/cities/ahmedabad/gujarat-ats-arrests-five-jaish-e-mohammed-links-ied-training-probe-10791074/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
+    },
+    {
+        "gridId": "308265651",
+        "info": "Name: Md Karibul Hasan Kabbo\nDOB: 2003",
+        "link1": "https://indianexpress.com/article/cities/ahmedabad/gujarat-ats-arrests-five-jaish-e-mohammed-links-ied-training-probe-10791074/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
+    },
+    {
+        "gridId": "308194186",
+        "info": "Name: Barkat Ali\nAlias: Barkat G Ali\nDOB: October of 1950",
+        "link1": "https://www.fastpeoplesearch.com/barkat-ali_id_G-9192561374489609075",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
+    },
+    {
+        "gridId": "308102470",
+        "info": "Name: Jason Evans\nDOB: 2000",
+        "link1": "https://www.bbc.com/news/uk-england-birmingham-65203493",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798741242501
     }
 ]
