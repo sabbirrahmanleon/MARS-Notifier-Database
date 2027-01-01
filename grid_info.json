@@ -137968,6 +137968,14 @@
         "timestamp": 1798781766604
     },
     {
+        "gridId": "308266009",
+        "info": "Entity Name: Carlos Torrez\nFull Name: Luis Carlos Torrez",
+        "link1": "https://www.democrata.es/en/international/the-justice-of-bolivia-orders-six-months-of-preventive-detention-for-the-former-prosecutor-torrez-for-drug-trafficking/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798781766604
+    },
+    {
         "gridId": "308268062",
         "info": "Name: Martín Tomás Ohrwaschel\nYOB: 1981",
         "link1": "https://www.dateas.com/es/persona/martin-tomas-ohrwaschel-20281667611",
@@ -138120,14 +138128,6 @@
         "timestamp": 1798796952289
     },
     {
-        "gridId": "308266009",
-        "info": "Name: Carlos Torrez\nAlias: Luis Carlos Torrez",
-        "link1": "https://www.democrata.es/en/international/the-justice-of-bolivia-orders-six-months-of-preventive-detention-for-the-former-prosecutor-torrez-for-drug-trafficking/",
-        "link2": "",
-        "link3": "",
-        "timestamp": 1798796952289
-    },
-    {
         "gridId": "308369565",
         "info": "Name: Amit Verma\nDOB: 1996",
         "link1": "https://timesofindia.indiatimes.com/city/kanpur/man-held-for-possession-of-stolen-jewellery-swallows-chain-bracelet/articleshow/137179950.cms",
@@ -138142,5 +138142,53 @@
         "link2": "",
         "link3": "",
         "timestamp": 1798796952289
+    },
+    {
+        "gridId": "308368679",
+        "info": "Name: Christopher Brown\nAlias: Christopher Wellington Brown\nDOB: 1970",
+        "link1": "https://neusenews.com/lcso-traffic-stop-leads-to-arrest-of-abc-store-theft-suspect-drug-charges/",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798801685712
+    },
+    {
+        "gridId": "308266124",
+        "info": "Name: Kirsten Anderson\nAlias: Kirsten D. Anderson\nDOB: 1978",
+        "link1": "https://www.kirstenanderson.org/about-us",
+        "link2": "https://minnlawyer.com/2017/07/20/ex-iowa-senate-gop-staffer-awarded-2-2m-in-lawsuit/",
+        "link3": "",
+        "timestamp": 1798801685712
+    },
+    {
+        "gridId": "308331930",
+        "info": "Name: Chris Kise\nAlias: Christopher Neal Kise, Christophe N Kise\nDOB: July 1978",
+        "link1": "https://www.truepeoplesearch.com/find/person/pn4n698226289u406r26",
+        "link2": "https://www.villageofmilfordcenter.com/village-admin.html",
+        "link3": "",
+        "timestamp": 1798801685712
+    },
+    {
+        "gridId": "298369047",
+        "info": "Name: Mark Juan Alexander Grace\nDOB: 2006",
+        "link1": "https://www.thenewstribune.com/news/local/crime/article318778873.html",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798801685712
+    },
+    {
+        "gridId": "308353472",
+        "info": "Name: Tipu Sultan\nAlias: Sheikh Md. Tipu Sultan",
+        "link1": "https://en.dailyinqilab.com/former-barishal-3-mp-tipu-sultan-arrested/#gsc.tab=0",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798801685712
+    },
+    {
+        "gridId": "308368264",
+        "info": "Name: Kim Jong-hyun\nDOB: 2000",
+        "link1": "https://thethaiger.com/hot-news/crime/5-south-koreans-held-in-call-centre-scam-raid-in-chon-buri",
+        "link2": "",
+        "link3": "",
+        "timestamp": 1798801685712
     }
 ]
